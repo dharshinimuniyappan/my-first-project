@@ -1,0 +1,39 @@
+{
+  "status": "success",
+  "message": "Pipeline executed.",
+  "data": {
+    "results": [
+      {
+        "id": 1001,
+        "customer_name": "Dharshini",
+        "email": "Dhashu@example.com",
+        "amount": "1234.56",
+        "currency": "USD",
+        "payment_method": "cash",
+        "balance": "100.00",
+        "date": "2025-12-01"
+      },
+      {
+        "id": 1002,
+        "customer_name": "Kishore",
+        "email": "Kishore@example.com",
+        "amount": "890.00",
+        "currency": "USD",
+        "payment_method": "cash",
+        "balance": "0.00",
+        "date": "2025-12-05"
+      },
+      {
+        "id": 1003,
+        "customer_name": "Boomika",
+        "email": "Boomi.rao@example.com",
+        "amount": "560.25",
+        "currency": "USD",
+        "payment_method": "cash",
+        "balance": "250.00",
+        "date": "2025-12-10"
+      }
+    ],
+    "failures": []
+  }
+}
